@@ -23,6 +23,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         
         if (password_verify($password_ingresada, $hash)) {
             $_SESSION['alumno_logeado'] = true;
+            $_SESSION['alumno_nombre'] = $nombre;
+            $_SESSION['alumno_usuario'] = $usuario;
             header("Location: index.php"); // Redirige a las reservas si el login es exitoso
             exit;
         } else {

@@ -56,4 +56,44 @@
 <script src="<?= asset_url('assets/js/http/booking_http_client.js') ?>"></script>
 <script src="<?= asset_url('assets/js/pages/booking.js') ?>"></script>
 
+<?php if (isset($_SESSION['alumno_logeado']) && $_SESSION['alumno_logeado'] === true): ?>
+<script>
+    $(document).ready(function() {
+        var nombreCompleto = <?= json_encode($_SESSION['alumno_nombre'] ?? '') ?>;
+        var usuario = <?= json_encode($_SESSION['alumno_usuario'] ?? '') ?>;
+        
+        var partes = nombreCompleto.split(' ');
+        var primerNombre = partes[0] || usuario;
+        var apellido = partes.slice(1).join(' ') || '-';
+        if (apellido === '') apellido = '-'; 
+        
+        // Esperamos a que los elementos del formulario existan y los rellenamos
+        var checkExist = setInterval(function() {
+            if ($('#first-name').length) {
+                $('#first-name').val(primerNombre).prop('readonly', true).css('background-color', '#e9ecef');
+                $('#last-name').val(apellido).prop('readonly', true).css('background-color', '#e9ecef');
+                
+                // Si tienes campos de Email o Teléfono activos, los llenamos con el ID para evitar errores de validación
+                if ($('#email').length && !$('#email').val()) {
+                    $('#email').val(usuario + '@cliente.local').prop('readonly', true).css('background-color', '#e9ecef');
+                }
+                if ($('#phone-number').length && !$('#phone-number').val()) {
+                    $('#phone-number').val(usuario).prop('readonly', true).css('background-color', '#e9ecef');
+                }
+                
+                // Si "ID Cliente" es un campo personalizado de EasyAppointments
+                $('[id^="custom-field"]').each(function() {
+                    var label = $(this).parent().find('label').text().toLowerCase();
+                    if(label.indexOf('id') !== -1 || label.indexOf('cliente') !== -1) {
+                        $(this).val(usuario).prop('readonly', true).css('background-color', '#e9ecef');
+                    }
+                });
+                
+                clearInterval(checkExist);
+            }
+        }, 100);
+    });
+</script>
+<?php endif; ?>
+
 <?php end_section('scripts'); ?>
