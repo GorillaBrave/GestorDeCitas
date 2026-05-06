@@ -1,28 +1,38 @@
 <?php
 
 // --- INICIO DE BLOQUEO DE SEGURIDAD ---
-session_start();
+// Obtenemos la URL actual sin los parámetros GET (?algo=1)
+$request_uri = explode('?', $_SERVER['REQUEST_URI'])[0];
+$script_name = $_SERVER['SCRIPT_NAME'];
 
-// Obtenemos la URL actual
-$request_uri = $_SERVER['REQUEST_URI'];
-
-// Permitir el acceso sin sesión de alumno a las rutas internas de EasyAppointments:
-// - /login (Login de administradores y maestros del sistema original)
-// - /backend (Panel de control original)
-// - /api (Para que funcione el calendario internamente)
-$es_ruta_interna = false;
-if (strpos($request_uri, '/login') !== false || 
-    strpos($request_uri, '/backend') !== false || 
-    strpos($request_uri, '/api') !== false) {
-    $es_ruta_interna = true;
+// Extraer la ruta (lo que va después de index.php)
+$path_info = '';
+if (strpos($request_uri, $script_name) === 0) {
+    $path_info = substr($request_uri, strlen($script_name));
+} else {
+    $dir = dirname($script_name);
+    if ($dir !== '/' && strpos($request_uri, $dir) === 0) {
+        $path_info = substr($request_uri, strlen($dir));
+    }
 }
+$path_info = trim($path_info, '/');
 
-// Si NO es una ruta interna, entonces exigimos el login del alumno
-if (!$es_ruta_interna) {
+// ¿Es la página principal de reservas (frontend)?
+// El frontend es cuando la ruta está vacía o empieza con 'booking'
+$es_frontend = ($path_info === '' || strpos($path_info, 'booking') === 0);
+
+// Si ES el frontend, exigimos el login del alumno
+if ($es_frontend) {
+    session_start(); // Iniciamos sesión SOLO aquí para no romper el admin
+    
     if (!isset($_SESSION['alumno_logeado']) || $_SESSION['alumno_logeado'] !== true) {
-        header("Location: login.php");
+        $base_path = str_replace('index.php', '', $_SERVER['SCRIPT_NAME']);
+        header("Location: " . $base_path . "login.php");
         exit;
     }
+    
+    // Cerramos la escritura de la sesión para no estorbar a CodeIgniter
+    session_write_close();
 }
 // --- FIN DE BLOQUEO DE SEGURIDAD 
 

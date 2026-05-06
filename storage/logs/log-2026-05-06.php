@@ -6981,3 +6981,1202 @@ ERROR - 2026-05-06 01:37:12 --> Could not find the language line "trigger_sync_h
     ),
   ),
 )
+ERROR - 2026-05-06 01:57:31 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 01:57:35 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 01:57:43 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 01:59:12 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 01:59:34 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:00:24 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:01:15 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:01:26 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:01:56 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:04:27 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:05:14 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:28:27 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:28:29 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:28:29 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:28:30 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:28:59 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:43:33 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:43:37 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:43:43 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:46:47 --> JSON exception: {"success":false,"message":"Credenciales inv\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'validate',\n    'class' => 'Login',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 359,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Credenciales inv\\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'validate\',\\n    \'class\' => \'Login\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 359,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+    'line' => 95,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \InvalidArgumentException::__set_state(array(
+         'message' => 'Credenciales inválidas proporcionadas, por favor intente nuevamente.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+         'line' => 84,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'validate',
+            'class' => 'Login',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 359,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'validate',
+    'class' => 'Login',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:46:54 --> 404 Page Not Found: Loginphp/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Loginphp/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Loginphp/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:48:13 --> JSON exception: {"success":false,"message":"Credenciales inv\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'validate',\n    'class' => 'Login',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 359,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Credenciales inv\\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'validate\',\\n    \'class\' => \'Login\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 359,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+    'line' => 95,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \InvalidArgumentException::__set_state(array(
+         'message' => 'Credenciales inválidas proporcionadas, por favor intente nuevamente.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+         'line' => 84,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'validate',
+            'class' => 'Login',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 359,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'validate',
+    'class' => 'Login',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:48:34 --> JSON exception: {"success":false,"message":"No username value provided.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'perform',\n    'class' => 'Recovery',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 359,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"No username value provided.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'perform\',\\n    \'class\' => \'Recovery\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 359,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Recovery.php',
+    'line' => 88,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \InvalidArgumentException::__set_state(array(
+         'message' => 'No username value provided.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Recovery.php',
+         'line' => 59,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'perform',
+            'class' => 'Recovery',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 359,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'perform',
+    'class' => 'Recovery',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:48:54 --> JSON exception: {"success":false,"message":"The user was not found in the database with the provided info.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\application\\\\controllers\\\\Recovery.php',\n    'line' => 68,\n    'function' => 'regenerate_password',\n    'class' => 'Accounts',\n    'type' => '->',\n    'args' => \n    array (\n      0 => 'William Rodriguez',\n      1 => 'petermarmuz@gmail.com',\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'perform',\n    'class' => 'Recovery',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  2 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 359,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"The user was not found in the database with the provided info.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\application\\\\\\\\controllers\\\\\\\\Recovery.php\',\\n    \'line\' => 68,\\n    \'function\' => \'regenerate_password\',\\n    \'class\' => \'Accounts\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n      0 => \'William Rodriguez\',\\n      1 => \'petermarmuz@gmail.com\',\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'perform\',\\n    \'class\' => \'Recovery\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  2 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 359,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Recovery.php',
+    'line' => 88,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'The user was not found in the database with the provided info.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\libraries\\Accounts.php',
+         'line' => 132,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Recovery.php',
+            'line' => 68,
+            'function' => 'regenerate_password',
+            'class' => 'Accounts',
+            'type' => '->',
+            'args' => 
+            array (
+              0 => 'William Rodriguez',
+              1 => 'petermarmuz@gmail.com',
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'perform',
+            'class' => 'Recovery',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 359,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'perform',
+    'class' => 'Recovery',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 02:51:20 --> 404 Page Not Found: Login4/index Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Exceptions.php',
+    'line' => 134,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => '404 Page Not Found: Login4/index',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Common.php',
+    'line' => 439,
+    'function' => 'show_404',
+    'class' => 'CI_Exceptions',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'Login4/index',
+      1 => true,
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 443,
+    'function' => 'show_404',
+    'args' => 
+    array (
+      0 => 'Login4/index',
+    ),
+  ),
+)
+ERROR - 2026-05-06 03:03:15 --> JSON exception: {"success":false,"message":"Credenciales inv\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'validate',\n    'class' => 'Login',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 362,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Credenciales inv\\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'validate\',\\n    \'class\' => \'Login\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 362,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+    'line' => 95,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \InvalidArgumentException::__set_state(array(
+         'message' => 'Credenciales inválidas proporcionadas, por favor intente nuevamente.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+         'line' => 84,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'validate',
+            'class' => 'Login',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 362,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'validate',
+    'class' => 'Login',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 03:03:19 --> JSON exception: {"success":false,"message":"Credenciales inv\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'validate',\n    'class' => 'Login',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\index.php',\n    'line' => 362,\n    'args' => \n    array (\n      0 => 'C:\\\\xampp\\\\htdocs\\\\easyappointments-1.5.2\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Credenciales inv\\u00e1lidas proporcionadas, por favor intente nuevamente.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'validate\',\\n    \'class\' => \'Login\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\index.php\',\\n    \'line\' => 362,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\easyappointments-1.5.2\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+    'line' => 95,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \InvalidArgumentException::__set_state(array(
+         'message' => 'Credenciales inválidas proporcionadas, por favor intente nuevamente.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\controllers\\Login.php',
+         'line' => 84,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'validate',
+            'class' => 'Login',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\index.php',
+            'line' => 362,
+            'args' => 
+            array (
+              0 => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'validate',
+    'class' => 'Login',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-05-06 03:17:37 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\xampp\\htdocs\\easyappointments-1.5.2\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
