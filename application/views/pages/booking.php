@@ -56,11 +56,11 @@
 <script src="<?= asset_url('assets/js/http/booking_http_client.js') ?>"></script>
 <script src="<?= asset_url('assets/js/pages/booking.js') ?>"></script>
 
-<?php if (isset($_SESSION['alumno_logeado']) && $_SESSION['alumno_logeado'] === true): ?>
+<?php if (defined('ALUMNO_NOMBRE')): ?>
 <script>
     $(document).ready(function() {
-        var nombreCompleto = <?= json_encode($_SESSION['alumno_nombre'] ?? '') ?>;
-        var usuario = <?= json_encode($_SESSION['alumno_usuario'] ?? '') ?>;
+        var nombreCompleto = <?= json_encode(ALUMNO_NOMBRE) ?>;
+        var usuario = <?= json_encode(ALUMNO_USUARIO) ?>;
         
         var partes = nombreCompleto.split(' ');
         var primerNombre = partes[0] || usuario;

@@ -31,6 +31,10 @@ if ($es_frontend) {
         exit;
     }
     
+    // Guardamos los datos en constantes porque CodeIgniter puede sobreescribir $_SESSION
+    define('ALUMNO_NOMBRE', $_SESSION['alumno_nombre'] ?? '');
+    define('ALUMNO_USUARIO', $_SESSION['alumno_usuario'] ?? '');
+    
     // Cerramos la escritura de la sesión para no estorbar a CodeIgniter
     session_write_close();
 }
