@@ -104,7 +104,18 @@ App.Http.Booking = (function () {
                 const selectedTimezone = $('#select-timezone').val();
                 const timeFormat = vars('time_format') === 'regular' ? 'h:mm a' : 'HH:mm';
 
-                response.forEach((availableHour) => {
+                response.forEach((availableHourData) => {
+                    let availableHour, spotsLeft, totalSpots;
+                    if (typeof availableHourData === 'object' && availableHourData !== null) {
+                        availableHour = availableHourData.time;
+                        spotsLeft = availableHourData.spots_left;
+                        totalSpots = availableHourData.total_spots;
+                    } else {
+                        availableHour = availableHourData;
+                        spotsLeft = null;
+                        totalSpots = null;
+                    }
+
                     const availableHourMoment = moment
                         .tz(selectedDate + ' ' + availableHour + ':00', providerTimezone)
                         .tz(selectedTimezone);
@@ -113,13 +124,18 @@ App.Http.Booking = (function () {
                         return; // Due to the selected timezone the available hour belongs to another date.
                     }
 
+                    let buttonText = availableHourMoment.format(timeFormat);
+                    if (spotsLeft !== null && totalSpots > 1) {
+                        buttonText += ' (' + spotsLeft + ' de ' + totalSpots + ' libres)';
+                    }
+
                     $availableHours.append(
                         $('<button/>', {
                             'class': 'btn btn-outline-secondary w-100 shadow-none available-hour',
                             'data': {
                                 'value': availableHour,
                             },
-                            'text': availableHourMoment.format(timeFormat),
+                            'text': buttonText,
                         }),
                     );
                 });
@@ -130,7 +146,7 @@ App.Http.Booking = (function () {
                         .removeClass('selected-hour')
                         .filter(
                             (index, availableHourEl) =>
-                                $(availableHourEl).text() ===
+                                $(availableHourEl).text().split(' (')[0] ===
                                 moment(vars('appointment_data').start_datetime).format(timeFormat),
                         )
                         .addClass('selected-hour');

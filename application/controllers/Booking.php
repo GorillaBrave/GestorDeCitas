@@ -648,16 +648,76 @@ class Booking extends EA_Controller
 
                 sort($available_hours);
 
-                $response = $available_hours;
+                $detailed_response = [];
+                foreach ($available_hours as $hour) {
+                    $total_spots = 0;
+                    $booked_spots = 0;
+                    foreach ($providers as $provider) {
+                        if (!in_array($service_id, $provider['services'])) {
+                            continue;
+                        }
+                        
+                        $provider_hours = $this->availability->get_available_hours(
+                            $selected_date,
+                            $service,
+                            $provider,
+                            $exclude_appointment_id,
+                        );
+
+                        if (in_array($hour, $provider_hours)) {
+                            $start = new DateTime($selected_date . ' ' . $hour . ':00');
+                            $end = clone $start;
+                            $end->add(new DateInterval('PT' . (int)$service['duration'] . 'M'));
+                            $booked = $this->appointments_model->get_attendants_number_for_period(
+                                $start,
+                                $end,
+                                $service['id'],
+                                $provider['id'],
+                                $exclude_appointment_id,
+                            );
+                            $total_spots += (int)$service['attendants_number'];
+                            $booked_spots += $booked;
+                        }
+                    }
+                    $spots_left = $total_spots - $booked_spots;
+                    $detailed_response[] = [
+                        'time' => $hour,
+                        'spots_left' => max(0, $spots_left),
+                        'total_spots' => $total_spots,
+                    ];
+                }
+                $response = $detailed_response;
             } else {
                 $provider = $this->providers_model->find($provider_id);
 
-                $response = $this->availability->get_available_hours(
+                $available_hours = $this->availability->get_available_hours(
                     $selected_date,
                     $service,
                     $provider,
                     $exclude_appointment_id,
                 );
+
+                $detailed_response = [];
+                foreach ($available_hours as $hour) {
+                    $start = new DateTime($selected_date . ' ' . $hour . ':00');
+                    $end = clone $start;
+                    $end->add(new DateInterval('PT' . (int)$service['duration'] . 'M'));
+                    $booked = $this->appointments_model->get_attendants_number_for_period(
+                        $start,
+                        $end,
+                        $service['id'],
+                        $provider['id'],
+                        $exclude_appointment_id,
+                    );
+                    $total_spots = (int)$service['attendants_number'];
+                    $spots_left = $total_spots - $booked;
+                    $detailed_response[] = [
+                        'time' => $hour,
+                        'spots_left' => max(0, $spots_left),
+                        'total_spots' => $total_spots,
+                    ];
+                }
+                $response = $detailed_response;
             }
 
             json_response($response);
