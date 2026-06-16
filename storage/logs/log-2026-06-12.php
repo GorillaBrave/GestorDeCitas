@@ -5191,3 +5191,1995 @@ ERROR - 2026-06-12 22:16:05 --> JSON exception: {"success":false,"message":"You 
     ),
   ),
 )
+ERROR - 2026-06-12 22:17:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:18:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:19:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:20:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:21:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:22:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:23:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:24:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:25:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:26:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:27:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:28:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:29:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:30:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:31:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:32:06 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:33:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:34:05 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:35:06 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:36:06 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:37:39 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:38:33 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:39:36 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:40:40 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:41:13 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:44:38 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:54:40 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-12 22:54:51 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-12 23:06:47 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-12 23:06:49 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 23:10:36 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 23:10:40 --> JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'get_calendar_appointments',\n    'class' => 'Calendar',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 372,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"You do not have the required permissions for this task.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'get_calendar_appointments\',\\n    \'class\' => \'Calendar\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 372,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+    'line' => 806,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'You do not have the required permissions for this task.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Calendar.php',
+         'line' => 652,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'get_calendar_appointments',
+            'class' => 'Calendar',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 372,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'get_calendar_appointments',
+    'class' => 'Calendar',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-12 23:10:59 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)

@@ -3508,7 +3508,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -3599,7 +3599,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -3614,7 +3614,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -3733,7 +3733,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -4358,7 +4358,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -4449,7 +4449,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -4464,7 +4464,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -4583,7 +4583,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -5194,7 +5194,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -5285,7 +5285,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -5300,7 +5300,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -5419,7 +5419,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -6044,7 +6044,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -6135,7 +6135,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -6150,7 +6150,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -6269,7 +6269,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -6880,7 +6880,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -6971,7 +6971,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -6986,7 +6986,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -7105,7 +7105,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -7730,7 +7730,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -7821,7 +7821,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -7836,7 +7836,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -7955,7 +7955,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -8566,7 +8566,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -8657,7 +8657,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -8672,7 +8672,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -8791,7 +8791,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -9417,7 +9417,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -9508,7 +9508,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -9523,7 +9523,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -9642,7 +9642,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -10254,7 +10254,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -10345,7 +10345,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -10360,7 +10360,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -10479,7 +10479,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -11105,7 +11105,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -11196,7 +11196,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -11211,7 +11211,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -11330,7 +11330,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -11942,7 +11942,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -12033,7 +12033,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -12048,7 +12048,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -12167,7 +12167,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -12793,7 +12793,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -12884,7 +12884,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -12899,7 +12899,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -13018,7 +13018,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -13630,7 +13630,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -13721,7 +13721,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -13736,7 +13736,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -13855,7 +13855,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -14481,7 +14481,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -14572,7 +14572,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -14587,7 +14587,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -14706,7 +14706,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -15318,7 +15318,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -15409,7 +15409,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -15424,7 +15424,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -15543,7 +15543,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -16169,7 +16169,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -16260,7 +16260,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -16275,7 +16275,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -16394,7 +16394,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -17006,7 +17006,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -17097,7 +17097,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -17112,7 +17112,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -17231,7 +17231,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -17857,7 +17857,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -17948,7 +17948,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -17963,7 +17963,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -18082,7 +18082,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -18694,7 +18694,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -18785,7 +18785,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -18800,7 +18800,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -18919,7 +18919,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -19544,7 +19544,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -19635,7 +19635,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -19650,7 +19650,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -19769,7 +19769,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -20380,7 +20380,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -20471,7 +20471,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -20486,7 +20486,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -20605,7 +20605,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -21230,7 +21230,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -21321,7 +21321,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -21336,7 +21336,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -21455,7 +21455,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -22066,7 +22066,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -22157,7 +22157,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -22172,7 +22172,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -22291,7 +22291,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -22916,7 +22916,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -23007,7 +23007,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -23022,7 +23022,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -23141,7 +23141,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -23752,7 +23752,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -23843,7 +23843,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -23858,7 +23858,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -23977,7 +23977,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -24601,7 +24601,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -24692,7 +24692,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -24707,7 +24707,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -24826,7 +24826,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -25436,7 +25436,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -25527,7 +25527,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -25542,7 +25542,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -25661,7 +25661,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -26285,7 +26285,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -26376,7 +26376,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -26391,7 +26391,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -26510,7 +26510,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -27120,7 +27120,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -27211,7 +27211,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -27226,7 +27226,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -27345,7 +27345,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -27969,7 +27969,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -28060,7 +28060,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -28075,7 +28075,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -28194,7 +28194,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -28804,7 +28804,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -28895,7 +28895,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -28910,7 +28910,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -29029,7 +29029,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">
@@ -29653,7 +29653,7 @@ Content-Transfer-Encoding: 8bit
 
 
     
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     
     
         
@@ -29744,7 +29744,7 @@ Content-Transfer-Encoding: 8bit
         
         Powered by
         
-            Easy!Appointments
+            AsysBit
         
         |
         
@@ -29759,7 +29759,7 @@ Content-Transfer-Encoding: 8bit
 <html lang="en">
 <head>
     <title>
-        Detalles de la cita | Easy!Appointments
+        Detalles de la cita | AsysBit
     </title>
 </head>
 <body style="font: 13px arial, helvetica, tahoma;">
@@ -29878,7 +29878,7 @@ Content-Transfer-Encoding: 8bit
                 border-top: 1px solid #EEE; background: #FAFAFA;">
         Powered by
         <a href="https://easyappointments.org" style="text-decoration: none;">
-            Easy!Appointments
+            AsysBit
         </a>
         |
         <a href="https://www.instagram.com/be_fit_brisas/" style="text-decoration: none;">

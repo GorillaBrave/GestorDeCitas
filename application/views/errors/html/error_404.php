@@ -74,7 +74,7 @@
     <p>
         <small>
             Powered by
-            <a href="https://easyappointments.org">Easy!Appointments</a>
+            <a href="https://asysbit.com">AsysBit</a>
         </small>
     </p>
 </div>

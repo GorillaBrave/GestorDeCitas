@@ -17,7 +17,8 @@
     <div class="mb-3 me-lg-5 mb-lg-0">
         <img class="me-1" src="<?= base_url('assets/img/alextselegidis-logo-16x16.png') ?>" alt="Alex Tselegidis Logo">
 
-        <a href="https://alextselegidis.com">Alex Tselegidis</a>
+        <a href="https://alextselegidis.com">Alex Tselegidis y</a>
+        <a href="https://asysbit.com">AsysBit</a>
 
         &copy; <?= date('Y') ?> - Software Development
     </div>
