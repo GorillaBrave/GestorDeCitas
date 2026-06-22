@@ -22,6 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $stmt->fetch();
         
         if (password_verify($password_ingresada, $hash)) {
+            $_SESSION['alumno_id'] = $id;
             $_SESSION['alumno_logeado'] = true;
             $_SESSION['alumno_nombre'] = $nombre;
             $_SESSION['alumno_usuario'] = $usuario;

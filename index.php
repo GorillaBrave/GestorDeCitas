@@ -32,6 +32,7 @@ if ($es_frontend) {
     }
     
     // Guardamos los datos en constantes porque CodeIgniter puede sobreescribir $_SESSION
+    define('ALUMNO_ID', $_SESSION['alumno_id'] ?? '');
     define('ALUMNO_NOMBRE', $_SESSION['alumno_nombre'] ?? '');
     define('ALUMNO_USUARIO', $_SESSION['alumno_usuario'] ?? '');
     
