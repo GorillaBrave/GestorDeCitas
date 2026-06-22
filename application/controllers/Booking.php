@@ -185,37 +185,40 @@ $customer['language']=session('language')?? config('language');
 
 
 // 1. Limpiamos primero el array con los campos del formulario básico nativo
+// =========================================================================
+// 1. PRIMERO VALIDAMOS: SI YA TIENE RESERVA HOY, PARAMOS TODO AQUÍ
+// =========================================================================
+if (defined('ALUMNO_ID') && !empty(ALUMNO_ID)) {
+    $fechaReserva = date('Y-m-d', strtotime($appointment['start_datetime']));
+    $id_servicio_nuevo = $appointment['id_services'];
+
+    $this->db->select('ea_appointments.id');
+    $this->db->from('ea_appointments');
+    $this->db->join('ea_users', 'ea_users.id = ea_appointments.id_users_customer');
+    $this->db->where('ea_users.custom_field_1', ALUMNO_ID); 
+    $this->db->where('ea_appointments.id_services', $id_servicio_nuevo);
+    $this->db->where('DATE(ea_appointments.start_datetime)', $fechaReserva);
+    $this->db->where('ea_appointments.status !=', 'cancelled');
+
+    $existeReservaMismoDia = $this->db->get()->num_rows();
+
+    if ($existeReservaMismoDia > 0) {
+        throw new RuntimeException('Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.');
+    }
+}
+
+// =========================================================================
+// 2. SI PASÓ LA VALIDACIÓN, RECIÉN AHÍ CREAMOS O ACTUALIZAMOS EL CLIENTE
+// =========================================================================
 $this->customers_model->only($customer, $this->allowed_customer_fields);
 
-
-// 2. Inyectamos la columna exacta de la BD DESPUÉS de limpiar, usando guiones bajos
 if (defined('ALUMNO_ID') && !empty(ALUMNO_ID)) {
-
     $customer['custom_field_1'] = ALUMNO_ID;
-
 }
 
-
-// 3. Guardamos el registro directamente
 $customer_id = $this->customers_model->save($customer);
-;
-$customer=$this->customers_model->find($customer_id);
-$appointment['id_users_customer']=$customer_id;
-if(defined('ALUMNO_ID')&&!empty(ALUMNO_ID)){
-$fechaReserva=date('Y-m-d',strtotime($appointment['start_datetime']));
-$id_servicio_nuevo=$appointment['id_services'];
-$this->db->select('ea_appointments.id');
-$this->db->from('ea_appointments');
-$this->db->join('ea_users','ea_users.id = ea_appointments.id_users_customer');
-$this->db->where('ea_users.custom_field_1',ALUMNO_ID);
-$this->db->where('ea_appointments.id_services',$id_servicio_nuevo);
-$this->db->where('DATE(ea_appointments.start_datetime)',$fechaReserva);
-$this->db->where('ea_appointments.status !=','cancelled');
-$existeReservaMismoDia=$this->db->get()->num_rows();
-if($existeReservaMismoDia>0){
-throw new RuntimeException('Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.');
-}
-}
+$customer = $this->customers_model->find($customer_id);
+$appointment['id_users_customer'] = $customer_id;
 $appointment['is_unavailability']=false;
 $appointment['color']=$service['color'];
 $appointment_status_options_json=setting('appointment_status_options','[]');

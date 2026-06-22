@@ -1886,3 +1886,1056 @@ ERROR - 2026-06-22 20:06:17 --> JSON exception: {"success":false,"message":"Ya r
     ),
   ),
 )
+ERROR - 2026-06-22 20:07:21 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 237,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 216,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 20:13:05 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 237,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 216,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 20:14:56 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 20:22:24 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 20:25:15 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 22:37:59 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 237,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 216,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 22:38:41 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 237,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 216,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 22:38:54 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:19:07 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 240,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 206,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:21:07 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 240,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 206,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:21:32 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:21:45 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 240,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 206,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:21:56 --> JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\u00eda de hoy. Intenta con otra clase o vuelve ma\u00f1ana.","trace":"array (\n  0 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    'line' => 481,\n    'function' => 'register',\n    'class' => 'Booking',\n    'type' => '->',\n    'args' => \n    array (\n    ),\n  ),\n  1 => \n  array (\n    'file' => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\index.php',\n    'line' => 373,\n    'args' => \n    array (\n      0 => 'C:\\\\laragon\\\\www\\\\easyappointment\\\\system\\\\core\\\\CodeIgniter.php',\n    ),\n    'function' => 'require_once',\n  ),\n)"} Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\http_helper.php',
+    'line' => 142,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'JSON exception: {"success":false,"message":"Ya reservaste esta clase para el d\\u00eda de hoy. Intenta con otra clase o vuelve ma\\u00f1ana.","trace":"array (\\n  0 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    \'line\' => 481,\\n    \'function\' => \'register\',\\n    \'class\' => \'Booking\',\\n    \'type\' => \'->\',\\n    \'args\' => \\n    array (\\n    ),\\n  ),\\n  1 => \\n  array (\\n    \'file\' => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\index.php\',\\n    \'line\' => 373,\\n    \'args\' => \\n    array (\\n      0 => \'C:\\\\\\\\laragon\\\\\\\\www\\\\\\\\easyappointment\\\\\\\\system\\\\\\\\core\\\\\\\\CodeIgniter.php\',\\n    ),\\n    \'function\' => \'require_once\',\\n  ),\\n)"}',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+    'line' => 240,
+    'function' => 'json_exception',
+    'args' => 
+    array (
+      0 => 
+      \RuntimeException::__set_state(array(
+         'message' => 'Ya reservaste esta clase para el día de hoy. Intenta con otra clase o vuelve mañana.',
+         'string' => '',
+         'code' => 0,
+         'file' => 'C:\\laragon\\www\\easyappointment\\application\\controllers\\Booking.php',
+         'line' => 206,
+         'trace' => 
+        array (
+          0 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            'line' => 481,
+            'function' => 'register',
+            'class' => 'Booking',
+            'type' => '->',
+            'args' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'file' => 'C:\\laragon\\www\\easyappointment\\index.php',
+            'line' => 373,
+            'args' => 
+            array (
+              0 => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+            ),
+            'function' => 'require_once',
+          ),
+        ),
+         'previous' => NULL,
+      )),
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\CodeIgniter.php',
+    'line' => 481,
+    'function' => 'register',
+    'class' => 'Booking',
+    'type' => '->',
+    'args' => 
+    array (
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:26:27 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:27:45 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:28:31 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:28:34 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:29:05 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:29:47 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:31:10 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:31:37 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:32:11 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
+ERROR - 2026-06-22 23:32:39 --> Could not find the language line "trigger_sync_hint" Trace: array (
+  0 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\system\\core\\Lang.php',
+    'line' => 197,
+    'function' => 'log_message',
+    'args' => 
+    array (
+      0 => 'error',
+      1 => 'Could not find the language line "trigger_sync_hint"',
+    ),
+  ),
+  1 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\helpers\\language_helper.php',
+    'line' => 31,
+    'function' => 'line',
+    'class' => 'CI_Lang',
+    'type' => '->',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+  2 => 
+  array (
+    'file' => 'C:\\laragon\\www\\easyappointment\\application\\views\\pages\\calendar.php',
+    'line' => 31,
+    'function' => 'lang',
+    'args' => 
+    array (
+      0 => 'trigger_sync_hint',
+    ),
+  ),
+)
