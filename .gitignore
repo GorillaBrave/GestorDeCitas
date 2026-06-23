@@ -1,2 +1,5 @@
 storage/cache/rate_limit_*
 /storage/cache/rate_limit_*
+
+/storage/logs/log-*.php
+/storage/sessions/ea_session*
